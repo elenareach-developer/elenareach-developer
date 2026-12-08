@@ -7,7 +7,7 @@
 # Elena Reach
 
 <p>
- As a senior Full Stack Developer, I have completed numerous tasks, apps, and assignments. I never thought about creating my own portfolio until now when I realized that some companies have disappeared or launched new products. I am currently presenting the work I've done during this summer when I started working as a Senior Full Stack Developer and instructor at CodePath.
+As a Senior Full Stack Developer, I have worked on numerous projects, applications, and technical assignments, covering full-stack development, AI-powered solutions, AI agents, and workflow automation. Until recently, I hadn't considered building a portfolio of my work. However, I realized that some of the companies I worked with have since disappeared or launched entirely new products, making it difficult to showcase my contributions. I am now putting together a portfolio of projects I've developed, including work from this summer when I started as a Senior Full Stack Developer and Instructor at CodePath, exploring modern software development practices and practical applications of AI.
 </p>
 
 ---
