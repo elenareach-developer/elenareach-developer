@@ -43,153 +43,140 @@ As a Senior Full Stack Developer, I have worked on numerous projects, applicatio
 
 ### My projects
 
-<i>At the moment I improve my React, Angular, ElasticSearch and AWS skills.</i> 💪
+<i>Currently exploring and building applications with React, TypeScript, Angular, Python, FastAPI, AWS, AI agents, LLMs, and IoT technologies.</i> 💪
 
-### Elastic Search
+### AI Applications & Intelligent Solutions
 
 <table border="0">
-  <tr>
-    <td>
-    <p style="color: red"> Searching App using Elastic Search</p>
-    <p> <strong>Tools: Express.js, vanilla.js, Elastic Search, React.js</strong>
-      </p>
-<p>Station model simplifies CRUD tasks with MongoDB and integrates with Elasticsearch for advanced search capabilities.</p>
-<p>Enjoy the power of real-time "Search as You Type" functionality to enhance your user experience.</p>
-<p>My application leverages a robust Station model with full CRUD capabilities, tightly integrated with both MongoDB and Elasticsearch.
-It also boasts a sophisticated "Search as You Type" feature to provide users with real-time, interactive search experiences.</p>
-<p>Through this combination of features, my app ensures seamless data management and enhanced user interactions.</p>
-<p>Seamless data management with Elasticsearch makes your application responsive and dynamic.</p>
-<p>View the code <a href="https://github.com/elenareach-developer/elasticsearch-app">here</a></p>
-  </tr>
+<tr>
+<th>Project description</th>
+<th width="35%">Preview</th>
+</tr>
+<tr>
+<td>
+<p style="color: red">\<strong>AI Chatbot — Multiple Personalities</strong></p>
+<p><strong>Tools: Python, FastAPI, React, TypeScript, LLM APIs</strong></p>
+<p>An interactive AI chatbot exploring multiple personalities and conversational styles. Each persona brings a different approach to communication, helping users interact with AI in a more engaging and personalized way.</p>
+<p>Explore conversational AI, prompt engineering, LLM integration, and dynamic response generation.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/chatbot.png">
+</td>
+</tr>
+<tr>
+<td>
+<p style="color: red">\<strong>AI Agents & Workflow Automation</strong></p>
+<p><strong>Tools: Python, LLMs, APIs, AI Agent Frameworks</strong></p>
+<p>A collection of experiments with AI agents designed to perform specialized tasks, interact with tools, process information, and automate multi-step workflows.</p>
+<p>Exploring agent orchestration, task delegation, tool integration, and practical applications of autonomous AI assistants.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/ai-agents.png">
+</td>
+</tr>
+<tr>
+<td>
+<p style="color: red">\<strong>RAG — Document-Based AI Assistant</strong></p>
+<p><strong>Tools: Python, FastAPI, React, TypeScript, Vector Database, Embeddings, Reranking</strong></p>
+<p>An AI-powered application that searches through documents and generates context-aware answers using Retrieval-Augmented Generation (RAG).</p>
+<p>Combines document processing, vector search, reranking, and LLM integration to improve information retrieval and answer relevance.</p>
+<p>View the code <a href="[https://github.com/elenareach-developer/diamond](https://github.com/elenareach-developer/diamond)">here</a>.</p>
+</td>
+<td>
+<img src="./assets/rag-assistant.png">
+</td>
+</tr>
 </table>
 
-### React Apps
+### React & Full Stack Applications
 
 <table border="0">
-  <tr>
-    <th>Project description</th>
-    <th width="35%">Preview</th>
-  </tr>
-  <tr>
-    <td>
-    <p style="color: red"> Vaccine Scheduler</p>
-    <p> <strong>Tools: React.js, Vite.js vanilla.js, Express.js</strong>
-      </p>
-    <p>The Vaccine Scheduler is a user-friendly web app for COVID-19 vaccine appointments. Register, schedule, and confirm appointments easily. Features include login, registration, date selection, location preference, and secure login for access.</p>
-    <p>The index.html file is empty, all elements are generated via JavaScript. The application is displayed correctly both on desktop and on mobile devices.</p>
-      <p>You can find the code <a href="https://github.com/elenareach-developer/vaccsine">here</a></p>
-    </td>
-    <td>
-      <img src ="./assets/vaccine.png"></a>
-    </td>
-  </tr>
-    <tr>
-    <td>
-    <p style="color: red">Reading Dashboard for Kids</p>
-      
-<p>A vibrant, child-friendly dashboard built with shadcn/ui, React, and Tailwind CSS. Designed to help kids track their reading progress in a fun and visual way.
-      </p>
-<h3>✨ Features</h3>
-<ul>
-   <li>📈 Reading Chart: View reading activity over the past 7 days (pages per day).</li>
-   <li>🚀 Reading Speed: Displays reading speed in words per minute (WPM).</li>
-   <li>📚 Book Difficulty: Shows a 5-star rating for the complexity of books read.</li>
-   <li>🏆 Rewards Section: Motivates kids with sticker-like achievements for consistent reading.</li>
-</ul>
-
-<h3>📦 Tech Stack</h3>
-<ul>
-   <li>React</li>
-   <li>TypeScript</li>
-   <li>Tailwind CSS</li>
-   <li>shadcn/ui.</li>
-<ul>
-      <p>You can find the code <a href="https://github.com/elenareach-developer/little_reader">here</a>. </p>
-    </td>
-    <td>
-        <img src ="./assets/littele_reader.png">
-    </td>
-    </tr>
-   <tr>
-      <td>
-      <p style="color: red">E-Commerce Store</p>
-      <p>
-        <strong>Tools: React,Veet, vanilla JS, pure HTML/CSS</strong>
-      </p>
-     <p>The <strong>Online Store</strong> is your convenient e-commerce destination. Explore a wide range of products and enjoy exclusive offers. Shop from a diverse selection, easily manage your cart, and reach out to us for support or inquiries. Experience hassle-free online shopping at the Online Store!</p>
-      <p>You can find the code <a href="https://github.com/elenareach-developer/student-store">here</a>.</p>
-    </td>
-    <td>
-        <img src ="./assets/student-store.png">
-    </td>
-  </tr>
- <tr>
-      <td>
-      <p style="color: red">React Learning Showcase</p>
-      <p>
-        <strong>Tools: UseState,UseHook, React Hooks, vanilla JS, pure HTML/CSS</strong>
-      </p>
-   <p>Explore React development with this interactive showcase:</p>
-<p>1. Layout, Navigation, Hooks, Counting, State Updates, Quizzes - Enhance your React skills.</p>
-<p>Perfect for developers looking to level up their React game.</p>
-      <p>You can find the code <a href="https://github.com/elenareach-developer/useState-react">here</a>.</p>
-    </td>
-    <td>
-      <a href="https://elenareach-developer.github.io/useState-react/">
-        <img src ="./assets/usehook.png">
-      </a>
-    </td>
-  </tr>
- <tr>
-      <td>
-      <p style="color: red">Dynamic Number Generator</p>
-      <p>
-        <strong>Tools: React, Veet.js, vanilla JS, pure HTML/CSS</strong>
-      </p>
-     <p>The "Dynamic Number Generator" is a user-friendly web app for uploading PDF files, displaying dynamic numbers, and user control.</p>
-<p>Upload PDFs, see real-time numbers, and manage auto-generation with Start and Stop buttons. It's a practical tool for various tasks.</p>
-      <p>You can find the code <a href="https://github.com/elenareach-developer/randomButtons---react">here</a>.</p>
-    </td>
-    <td>
-        <img src ="./assets/randomButtons.png">
-    </td>
-  </tr>
+<tr>
+<th>Project description</th>
+<th width="35%">Preview</th>
+</tr>
+<tr>
+<td>
+<p style="color: red">\<strong>Diadema — Travel Application</strong></p>
+<p>\<strong>Tools: React, TypeScript, Python, FastAPI</strong></p>
+<p>A travel application concept focused on creating an interactive experience for exploring travel information and organizing trips.</p>
+<p>Exploring full-stack architecture, API integration, user interfaces, and opportunities to incorporate AI-powered travel assistance.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/diadema.png">
+</td>
+</tr>
+<tr>
+<td>
+p style="color: red">\<strong>Business Analytics Dashboard</strong></p>
+<p>\<strong>Tools: React, TypeScript, Python, FastAPI, CSV, LLM Integration</strong></p>
+<p>A business analytics application exploring project tracking, financial data, budgets, and operational performance.</p>
+<p>Includes experiments with data visualization, CSV processing, business metrics, and AI-assisted analysis to turn raw information into useful insights.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/business-dashboard.png">
+</td>
+</tr>
 </table>
 
-### Web-site`s template
+### IoT, Smart Systems & Applied AI
 
 <table border="0">
-  <tr>
-    <th>Project description</th>
-    <th width="35%">Preview</th>
-  </tr>
-  <tr>
-    <td>
-    <p style="color: red">Helsinkicitybike</p>
-    <p> <strong>Tools: vanilla JavaScript, React.Js pure HTML/CSS, Bootsrap</strong>
-      </p>
-    <p>The "Data Dashboard and Reporting" website offers easy navigation and a range of features for accessing and managing data.</p>
-<p>Explore order, customer, and integration sections, view current month and last quarter data, and dive into year-end sale statistics.</p>
-    <p>You can find the code <a href="https://github.com/elenareach-developer/Helsinkicitybike">here</a>.</p>
-    </td>
-    <td>
-      <img src ="./assets/Helsinkicitybike.png">
-    </td>
-  </tr>
-  <tr>
-    <td>
-    <p style="color: red">Portfolio</p>
-    <p> <strong>Tools: vanilla JavaScript, pure HTML/CSS CSS-Flexbox, CSS-Variables</strong>
-      </p>
-    <p>The "Samantha He - Software Developer Portfolio" is a comprehensive online showcase that provides insight into Samantha He's professional journey as a software developer.</p>
-<p>Explore her diverse experiences and notable work in mobile app design, web design, and product design. Connect with Samantha to learn more about her contributions to the tech world.</p>
-    <p>You can find the code <a href="https://github.com/elenareach/site-week1-lab1-personal-website-exemplar">here</a>.</p>
-    </td>
-    <td>
-      <img src ="./assets/simplehtml.png" />
-    </td>
-  </tr>
-   </table>
+<tr>
+<th>Project description</th>
+<th width="35%">Preview</th>
+</tr>
+<tr>
+<td>
+<p style="color: red"><strong>The Winter Garden — Smart Garden</strong></p>
+<p><strong>Tools: React, TypeScript, Python, FastAPI, ESP32, IoT Sensors</strong></p>
+<p>A smart gardening project combining software development, IoT, and AI concepts to create an intelligent plant-monitoring environment.</p>
+<p>Explores temperature and humidity monitoring, light sensors, environmental data visualization, and future AI-powered plant care recommendations.</p>
+<p>The project also explores the connection between technology, gardening, and business ideas.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/smart-garden.png">
+</td>
+</tr>
+<tr>
+<td>
+<p style="color: red"><strong>Smart Orchid</strong></p>
+<p><strong>Tools: React, TypeScript, Material UI, Python, FastAPI</strong></p>
+p>A plant-monitoring application concept designed to track orchid conditions and visualize environmental data.</p>
+<p>Explores dashboards for multiple plants, sensor data integration, monitoring, and intelligent plant-care recommendations.</p>
+<p>View the code <a href="#">here</a>.</p>
+</td>
+<td>
+<img src="./assets/smart-orchid.png">
+</td>
+</tr>
+</table>
+
+### AI Education & Developer Projects
+
+<table border="0">   <tr>     <th>Project description</th>     <th width="35%">Preview</th>   </tr>   <tr>     <td>       <p style="color: red"><strong>AI-Powered Learning & Tutor Systems</strong></p>       <p><strong>Tools: React, TypeScript, AWS, Python, LLM APIs, Speech-to-Text</strong></p>       <p>Exploring AI-assisted learning experiences, including voice-based interactions, transcription, automated evaluation, and personalized feedback.</p>       <p>Combines frontend development and AI services to support interactive educational workflows with human review and confirmation.</p>     </td>     <td>       <img src="./assets/ai-tutor.png">     </td>   </tr> </table>
+
+### My Technology Stack
+
+<strong>Frontend:</strong> React, Angular, TypeScript, JavaScript, Material UI
+
+<strong>Backend:</strong> Python, FastAPI, Node.js, Express.js
+
+<strong>AI & Machine Learning:</strong> LLMs, RAG, Vector Search, Embeddings, Reranking, AI Agents, Prompt Engineering
+
+<strong>Cloud & DevOps:</strong> AWS, Git, GitHub, Docker
+
+<strong>Data & IoT:</strong> MongoDB, SQL, CSV, Elasticsearch, ESP32, Sensors
+
+---
+
+*My portfolio is a growing collection of professional projects, independent experiments, and practical applications. I enjoy combining software engineering, AI, and creative problem-solving to turn ideas into working solutions.*
+
 
 ---
 
